@@ -1,0 +1,4 @@
+<?php $pageTitle='About'; require_once __DIR__.'/includes/header.php'; page_intro('About BiG BrAnd Labels','A premium destination for music discovery, downloads, and promotion.'); ?>
+<section class="section-pad"><div class="container"><div class="surface p-4"><p>BiG BrAnd Labels connects artists, labels, DJs, and fans with a curated catalog, promotion orders, dashboards, approval tools, and download analytics.</p><div class="row g-3 mt-2"><div class="col-md-4"><div class="icon-line"><i class="bi bi-shield-check"></i> Rights-aware uploads</div></div><div class="col-md-4"><div class="icon-line"><i class="bi bi-bar-chart"></i> Analytics dashboards</div></div><div class="col-md-4"><div class="icon-line"><i class="bi bi-megaphone"></i> Promotion workflows</div></div></div></div></div></section>
+<?php require_once __DIR__.'/includes/footer.php'; ?>
+
